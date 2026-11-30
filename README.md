@@ -109,6 +109,8 @@ to your own terminal and says so.
 [honest-autoresearch](https://github.com/coalfire-create/honest-autoresearch): the same question for
 research agents. When an agent reports that an experiment improved something, was it seed noise?
 
+[isitnoise](https://github.com/coalfire-create/isitnoise): the same question for model launches. Is that benchmark lead real, or one question of luck?
+
 ## 한국어 요약
 
 AI 코딩 도구가 "고쳤어요", "완료했어요"라고 한 말이 실제로 맞았는지, 내 컴퓨터에 이미 쌓인 대화
