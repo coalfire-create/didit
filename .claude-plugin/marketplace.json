@@ -1,6 +1,9 @@
 {
   "name": "didit",
-  "owner": { "name": "Jeonghan Lee" },
+  "description": "Audit your coding agent's 'done / fixed' claims from local transcripts.",
+  "owner": {
+    "name": "Jeonghan Lee"
+  },
   "plugins": [
     {
       "name": "didit",
