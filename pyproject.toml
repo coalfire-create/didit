@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "didit"
+version = "0.1.0"
+description = "Your coding agent says 'Fixed!'. How often was it? Audits Claude Code and Codex transcripts locally."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Jeonghan Lee" }]
+dependencies = []
+keywords = ["claude-code", "codex", "ai-agents", "coding-agents", "calibration", "audit"]
+
+[project.scripts]
+didit = "didit.cli:main"
+
+[tool.setuptools]
+packages = ["didit"]
