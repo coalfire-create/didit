@@ -1,0 +1,11 @@
+{
+  "name": "didit",
+  "description": "Your coding agent says 'Fixed!'. How often was it? Audits local Claude Code and Codex transcripts; nothing leaves your machine.",
+  "version": "0.1.0",
+  "author": { "name": "Jeonghan Lee" },
+  "homepage": "https://github.com/coalfire-create/didit",
+  "repository": "https://github.com/coalfire-create/didit",
+  "license": "MIT",
+  "keywords": ["audit", "claude-code", "codex", "reliability"],
+  "skills": ["./skills/didit"]
+}

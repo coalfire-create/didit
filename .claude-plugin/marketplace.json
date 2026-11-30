@@ -1,0 +1,11 @@
+{
+  "name": "didit",
+  "owner": { "name": "Jeonghan Lee" },
+  "plugins": [
+    {
+      "name": "didit",
+      "source": "./",
+      "description": "Audit how often your coding agent's 'done / fixed / works' claims held up, from local transcripts."
+    }
+  ]
+}

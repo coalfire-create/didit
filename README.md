@@ -11,30 +11,40 @@ before claiming success?
 
 One command, no setup, no API key, nothing leaves your computer.
 
+![didit demo](docs/demo.gif)
+
+*The author's own numbers: 202 claims from Claude Code and Codex sessions since July 2026.*
+
+## Install
+
 ```bash
 uvx --from git+https://github.com/coalfire-create/didit didit --card card.svg
 # or: pip install git+https://github.com/coalfire-create/didit && didit
 ```
 
-<img src="docs/card.png" width="560" alt="didit card: 1 in 40 claims contradicted">
+As a Claude Code plugin (adds a `/didit` command and a skill, so you can just ask "how reliable have you been?"):
 
-*The author's own card: 201 claims from Claude Code and Codex sessions since July 2026.*
+```
+/plugin install didit --marketplace coalfire-create/didit
+```
+
+<img src="docs/card.png" width="520" alt="didit card: 1 in 40 claims contradicted">
 
 ## What you get
 
 ```
-  'done / fixed / works' claims found     224
-  ...that you replied to                  201
+  'done / fixed / works' claims found     225
+  ...that you replied to                  202
   ...and your reply said it wasn't so     5  (2.5%, 95% CI 1.1%-5.7%; 1 in 40)
   ...you said thanks / it works           1
-  ...you just moved on to the next thing  195
+  ...you just moved on to the next thing  196
 
   claims right after editing code         80
     nothing run after the last edit       2  (2.5%)
     no test/build/lint after last edit    28  (35.0%)
 
   by model:
-    claude-opus-5-5                1.5% contradicted  (n=131)
+    claude-opus-5-5                1.5% contradicted  (n=132)
     claude-sonnet-5-5              0.0% contradicted  (n=25)
     codex                         12.5% contradicted  (n=24)
 ```
