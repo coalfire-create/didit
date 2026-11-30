@@ -1,5 +1,7 @@
 # didit
 
+[![tests](https://github.com/coalfire-create/didit/actions/workflows/test.yml/badge.svg)](https://github.com/coalfire-create/didit/actions/workflows/test.yml) ![python](https://img.shields.io/badge/python-3.10%2B-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen) ![local only](https://img.shields.io/badge/data-stays%20local-informational) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
+
 **Your coding agent says "Fixed!" How often was it?**
 
 `didit` reads the transcripts your coding agent already keeps on your machine (Claude Code, Codex),
